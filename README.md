@@ -74,11 +74,14 @@
 
 ## Currently Learning
 
-- Score Matching・Score-based SDE
-- Diffusion Models
-- Flow Matching
-- 深層学習の理論と実装
-- 機械学習モデルの評価・改善
+- VAE・HVAE・DDPM
+- EBM・Score Matching（SM / DSM / SSM）
+- NCSN・Langevin Dynamics
+- Score-based SDE・Probability Flow ODE
+- Flow Matching（FM）
+- Classifier Guidance・Classifier-Free Guidance（CFG）
+- 深層学習の理論・数式導出・実装
+- 機械学習モデルの設計・評価・改善
 
 ## Career Goal
 
